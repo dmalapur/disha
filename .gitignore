@@ -1,0 +1,17 @@
+.DS_Store
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+.env
+.venv/
+venv/
+# Private clinical data and generated artifacts
+*.dcm
+*.nii
+*.nii.gz
+*.joblib
+*.pkl
+*.pickle
+*.csv
+*.xlsx
+*.xls
